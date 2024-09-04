@@ -1,6 +1,6 @@
 Return error when not all frames are encoded. (from AkarinVS)  
-The custom tunes of original Yuuki mod is deleted.  
-The GOP-wise segmentation output is changed to my preference.  
+The custom tunes of original Yuuki mod are removed.  
+The GOP-wise segmentation output is changed to my preference (now output files should be binarily concateanted instead of read by specific tool).  
 The SEI parameters information is reordered.  
 The progress and summary display is changed.  
 The compliance of specification check of hdr10-opt feature is essentially removed (warning instead of force disabling).  
