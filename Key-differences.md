@@ -4,16 +4,16 @@ The GOP-wise segmentation output is changed to my preference.
 The SEI parameters information is reordered.  
 The progress and summary display is changed.  
 The compliance of specification check of hdr10-opt feature is essentially removed (warning instead of force disabling).  
-Slightly modified hdr10-opt feature to make it compatible with bitdepth 8 and 12.
+Slightly modified hdr10-opt feature to make it compatible with bitdepth 8 and 12.  
 
 Custom preset: slowxx. It's based on preset slow. xx means plus plus (as in cxx) definitely not some weirdo that calls himself x_x.  
 Custom tunes: f ff fff ffff fffff ffffff fffffff ffffffff fffffffff ffffffffff fffffffffff ffffffffffff fffffffffffff ffffffffffffff fffffffffffffff ffffffffffffffff fffffffffffffffff ffffffffffffffffff (18 levels) e ee eee eeee eeeee eeeeee eeeeeee eeeeeeee eeeeeeeee eeeeeeeeee eeeeeeeeeee eeeeeeeeeeee eeeeeeeeeeeee (13 levels) vq1 vq2 vq3.  
 
-New aq-modes: 2523 2524 2525. (and 5 from folks) (and aq-bias-strength)
-2523: aq-mode 1 with dark bias from aq-mode 3.
-2524: block-wise compare between aq-mode 1 and 2 and choose lower qp.
-2525: aq-mode 2524 with dark bias.
-They are for high bitrate encoding.
+New aq-modes: 2523 2524 2525. (and 5 from folks) (and aq-bias-strength)  
+2523: aq-mode 1 with dark bias from aq-mode 3.  
+2524: block-wise compare between aq-mode 1 and 2 and choose lower qp.  
+2525: aq-mode 2524 with dark bias.  
+They are for high bitrate encoding.  
 
 ---
 ### Some explanation of custom tunes
@@ -21,4 +21,4 @@ They are for high bitrate encoding.
 First of all, they are mainly designed to be used in combination with preset slowxx.  
 **"f-series"** is for speed up the encoding, with more f the more speed oriented trade-offs are made.  
 **"e-series"** (full form: ENHANCE!) if for slow down the encoding speed. As you might have guessed from its sarcastic name, it's not necessarily a good choice as it't purpose is purely for the reduction of encoding speed and bringing agony and suffering.  
-**"vq-series"** is for quality. The letter v stands for the vmaf as the assistant, it conveniently also stands for my personal visual comparison is involved. It's main goal isn't very speed relavent but it also slows down the encoding speed, so I have split them into 3 levels.
+**"vq-series"** is for quality. The letter v stands for the vmaf as the assistant, it conveniently also stands for my personal visual comparison is involved. It's main goal isn't very speed relavent but it also slows down the encoding speed, so I have split them into 3 levels.  
