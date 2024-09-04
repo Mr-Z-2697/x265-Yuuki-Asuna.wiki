@@ -7,7 +7,7 @@ The compliance of specification check of hdr10-opt feature is essentially remove
 Slightly modified hdr10-opt feature to make it compatible with bitdepth 8 and 12.
 
 Custom preset: slowxx. It's based on preset slow. xx means plus plus (as in cxx) definitely not some weirdo that calls himself x_x.  
-Custom tunes: f ff fff ffff fffff ffffff fffffff ffffffff fffffffff ffffffffff fffffffffff ffffffffffff fffffffffffff ffffffffffffff fffffffffffffff ffffffffffffffff fffffffffffffffff ffffffffffffffffff e ee eee eeee eeeee eeeeee eeeeeee eeeeeeee eeeeeeeee eeeeeeeeee eeeeeeeeeee eeeeeeeeeeee eeeeeeeeeeeee vq1 vq2 vq3.  
+Custom tunes: f ff fff ffff fffff ffffff fffffff ffffffff fffffffff ffffffffff fffffffffff ffffffffffff fffffffffffff ffffffffffffff fffffffffffffff ffffffffffffffff fffffffffffffffff ffffffffffffffffff (18 levels) e ee eee eeee eeeee eeeeee eeeeeee eeeeeeee eeeeeeeee eeeeeeeeee eeeeeeeeeee eeeeeeeeeeee eeeeeeeeeeeee (13 levels) vq1 vq2 vq3.  
 
 New aq-modes: 2523 2524 2525. (and 5 from folks) (and aq-bias-strength)
 
