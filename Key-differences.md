@@ -10,6 +10,10 @@ Custom preset: slowxx. It's based on preset slow. xx means plus plus (as in cxx)
 Custom tunes: f ff fff ffff fffff ffffff fffffff ffffffff fffffffff ffffffffff fffffffffff ffffffffffff fffffffffffff ffffffffffffff fffffffffffffff ffffffffffffffff fffffffffffffffff ffffffffffffffffff (18 levels) e ee eee eeee eeeee eeeeee eeeeeee eeeeeeee eeeeeeeee eeeeeeeeee eeeeeeeeeee eeeeeeeeeeee eeeeeeeeeeeee (13 levels) vq1 vq2 vq3.  
 
 New aq-modes: 2523 2524 2525. (and 5 from folks) (and aq-bias-strength)
+2523: aq-mode 1 with dark bias from aq-mode 3.
+2524: block-wise compare between aq-mode 1 and 2 and choose lower qp.
+2525: aq-mode 2524 with dark bias.
+They are for high bitrate encoding.
 
 ---
 ### Some explanation of custom tunes
