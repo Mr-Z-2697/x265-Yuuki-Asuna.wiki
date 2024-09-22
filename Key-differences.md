@@ -1,18 +1,22 @@
-Return error when not all frames are encoded. (from AkarinVS)  
-The custom tunes of original Yuuki mod are removed.  
-The GOP-wise segmentation output is changed to my preference (now output files should be binarily concateanted instead of read by specific tool).  
-The SEI parameters information is reordered.  
-The progress and summary display is changed.  
-The compliance of specification check of hdr10-opt feature is essentially removed (warning instead of force disabling).  
-Slightly modified hdr10-opt feature to make it compatible with bitdepth 8 and 12.  
+# a
+1. Return error when not all frames are encoded. (from AkarinVS)  
+1. The custom tunes of original Yuuki mod are removed.  
+1. The GOP-wise segmentation output is changed to my preference (now output files should be binarily concateanted instead of read by specific tool).  
+1. The SEI parameters information is reordered.  
+1. The progress and summary display is changed.  
+1. The compliance of specification check of hdr10-opt feature is essentially removed (warning instead of force disabling).  
+1. Slightly modified hdr10-opt feature to make it compatible with bitdepth 8 and 12.  
+# ?
+1. Custom preset: slowxx. It's based on preset slow. xx means plus plus (as in cxx) definitely not some weirdo that calls himself x_x.  
+1. [Custom tunes](https://github.com/Mr-Z-2697/x265-Yuuki-Asuna/wiki/Key-differences#some-explanation-of-custom-tunes):  
+* f ff fff ffff fffff ffffff fffffff ffffffff fffffffff ffffffffff fffffffffff ffffffffffff fffffffffffff ffffffffffffff fffffffffffffff ffffffffffffffff fffffffffffffffff ffffffffffffffffff (18 levels)  
+* e ee eee eeee eeeee eeeeee eeeeeee eeeeeeee eeeeeeeee eeeeeeeeee eeeeeeeeeee eeeeeeeeeeee eeeeeeeeeeeee (13 levels)  
+* vq1 vq2 vq3.  
 
-Custom preset: slowxx. It's based on preset slow. xx means plus plus (as in cxx) definitely not some weirdo that calls himself x_x.  
-Custom tunes: f ff fff ffff fffff ffffff fffffff ffffffff fffffffff ffffffffff fffffffffff ffffffffffff fffffffffffff ffffffffffffff fffffffffffffff ffffffffffffffff fffffffffffffffff ffffffffffffffffff (18 levels) e ee eee eeee eeeee eeeeee eeeeeee eeeeeeee eeeeeeeee eeeeeeeeee eeeeeeeeeee eeeeeeeeeeee eeeeeeeeeeeee (13 levels) vq1 vq2 vq3.  
-
-New aq-modes: 2523 2524 2525. (and 5 from folks) (and aq-bias-strength)  
-2523: aq-mode 1 with dark bias from aq-mode 3.  
-2524: block-wise compare between aq-mode 1 and 2 and choose lower qp.  
-2525: aq-mode 2524 with dark bias.  
+1. New aq-modes: 2523 2524 2525. (and 5 from folks) (and aq-bias-strength)  
+* 2523: aq-mode 1 with dark bias from aq-mode 3.  
+* 2524: block-wise compare between aq-mode 1 and 2 and choose lower qp.  
+* 2525: aq-mode 2524 with dark bias.  
 They are for high bitrate encoding.  
 
 ---
