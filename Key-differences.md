@@ -24,5 +24,5 @@ They are for high bitrate encoding.
 
 First of all, they are mainly designed to be used in combination with preset slowxx.  
 **"f-series"** is for speed up the encoding, with more f the more speed oriented trade-offs are made.  
-**"e-series"** (full form: ENHANCE!) is for slow down the encoding speed. As you might have guessed from its sarcastic name, it's not necessarily a good choice as it't purpose is purely for the reduction of encoding speed and bringing agony and suffering.  
+**"e-series"** (full form: ENHANCE!) is for slow down the encoding speed. As you might have guessed from its sarcastic name, it's not necessarily a good choice as its purpose is purely the reduction of encoding speed and the induction of agony and suffering.  
 **"vq-series"** is for quality. The letter v stands for the vmaf as the assistant, it conveniently also stands for my personal visual comparison is involved. It's main goal isn't very speed relavent but it also slows down the encoding speed, so I have split them into 3 levels.  
