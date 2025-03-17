@@ -6,6 +6,7 @@
 1. The progress and summary display is changed.  
 1. The compliance of specification check of hdr10-opt feature is essentially removed (warning instead of force disabling).  
 1. Slightly modified hdr10-opt feature to make it compatible with bitdepth 8 and 12.  
+1. [Removed unnecessary loop in cutree frame duration calculation](https://github.com/Mr-Z-2697/x265-Yuuki-Asuna/commit/6a0c74eb26d1d4b645043beeaa2189d4f33940cc).    
 # ?
 1. Custom preset: slowxx. It's based on preset slow. xx means plus plus (as in cxx) definitely not some weirdo that calls himself x_x.  
 1. [Custom tunes](https://github.com/Mr-Z-2697/x265-Yuuki-Asuna/wiki/Key-differences#some-explanation-of-custom-tunes):  
