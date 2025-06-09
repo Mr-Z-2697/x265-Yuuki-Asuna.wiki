@@ -1,5 +1,5 @@
 # a
-1. UNALIVE THE PROCESS IMMEDIATELY WHEN ANY ERROR OCCURS.
+1. **UNALIVE THE PROCESS IMMEDIATELY WHEN ANY ERROR OCCURS**.
 1. Return error when not all frames are encoded. (from AkarinVS)  
 1. The custom tunes of original Yuuki mod are removed.  
 1. The GOP-wise segmentation output is changed to my preference (now output files should be binarily concateanted instead of read by specific tool).  
